@@ -1,0 +1,10 @@
+Version: 1
+MajorVersion: 0
+MinorVersion: 1
+DisplayName: "Brave New World"
+Description: "Realistic and survival-friendly world generator."
+Overworld:
+  PresetFolderName: "Brave New World"
+Settings:
+  GenerateStructures: true
+  BonusChest: false

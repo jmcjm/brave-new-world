@@ -1,0 +1,103 @@
+ConfigVersion: 3
+BiomeType: OVERWORLD
+BiomeTags: 
+BiomeSize: 4
+BiomeRarity: 75
+BiomeMapColor: 0xFFFFFF
+RiverBiome: 
+IsleInBiomes: Mountains Extreme
+BiomeSizeWhenIsle: 7
+BiomeRarityWhenIsle: 100
+BorderInBiomes: 
+OnlyBorderNear: 
+NotBorderNear: 
+BiomeSizeWhenBorder: 8
+BiomeHeight: 2.35
+BiomeVolatility: 0.65
+SmoothRadius: 8
+CustomHeightControlSmoothRadius: 2
+PeakFactor: 1.0
+ValleyFactor: 1.0
+Volatility1: 0.588235
+Volatility2: 1.0
+VolatilityWeight1: 6.0
+VolatilityWeight2: 2.4
+DisableBiomeHeight: false
+CustomHeightControl: 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
+StoneBlock: minecraft:stone
+SurfaceBlock: minecraft:grass_block
+GroundBlock: minecraft:dirt
+UnderWaterSurfaceBlock: minecraft:dirt
+SurfaceAndGroundControl: minecraft:stone, minecraft:gravel, minecraft:stone, -4.0, minecraft:snow_block, minecraft:gravel, minecraft:snow_block, 4.0, minecraft:snow_block, minecraft:gravel, minecraft:packed_ice, 7.0
+ReplacedBlocks: (minecraft:grass_block,minecraft:stone,141,319),(minecraft:dirt,minecraft:stone,141,319),(minecraft:coarse_dirt,minecraft:stone,141,319),(minecraft:podzol,minecraft:stone,141,319)
+UseWorldWaterLevel: false
+WaterLevelMax: 63
+WaterLevelMin: -64
+WaterBlock: minecraft:water
+IceBlock: minecraft:ice
+PackedIceBlock: minecraft:packed_ice
+SnowBlock: minecraft:snow_block
+CooledLavaBlock: minecraft:obsidian
+BiomeTemperature: 0.2050
+UseFrozenOceanTemperature: false
+BiomeWetness: 0.0
+SkyColor: 0x7BA5FF
+WaterColor: 0xFFFFFF
+GrassColor: 0x90B586
+GrassColorModifier: None
+FoliageColor: 0x73A267
+FogColor: 0x000000
+FogDensity: 0.0
+WaterFogColor: 0x000000
+MoodSound: minecraft:ambient.cave
+MoodSoundDelay: 6000
+MoodSearchRange: 8
+MoodOffset: 2.0
+SmallLake(minecraft:water,4,10.964602,-56,120)
+SmallLake(minecraft:lava,2,1.566372,-56,120)
+UnderGroundLake(25,60,2,11.27451,-64,50)
+Dungeon(1,8.0,100,100)
+Ore(minecraft:dirt,33,13,96.153846,-64,255,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite,minecraft:deepslate)
+Ore(minecraft:gravel,33,10,100.0,-64,255,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite,minecraft:deepslate)
+Ore(minecraft:granite,33,18,99.451303,-64,80,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite,minecraft:deepslate)
+Ore(minecraft:diorite,33,18,99.451303,-64,80,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite,minecraft:deepslate)
+Ore(minecraft:andesite,33,18,99.451303,-64,80,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite,minecraft:deepslate)
+Ore(minecraft:coal_ore,17,22,96.546864,-8,128,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_coal_ore,17,12,94.315245,-64,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:iron_ore,9,23,97.658863,-8,64,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_iron_ore,9,23,97.658863,-64,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:gold_ore,9,3,82.828283,-8,32,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_gold_ore,9,5,88.484848,-64,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:redstone_ore,8,12,98.039216,-8,16,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_redstone_ore,8,35,98.151261,-64,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:diamond_ore,8,2,73.529412,-8,16,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_diamond_ore,8,5,85.882353,-64,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:lapis_ore,7,2,73.529412,-8,16,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_lapis_ore,7,5,85.882353,-64,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:emerald_ore,7,2,66.326531,-8,56,minecraft:stone,minecraft:granite,minecraft:diorite,minecraft:andesite)
+Ore(minecraft:deepslate_emerald_ore,7,2,66.326531,-56,8,minecraft:deepslate,minecraft:granite,minecraft:diorite,minecraft:andesite)
+UnderWaterOre(minecraft:sand,7,3,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
+UnderWaterOre(minecraft:clay,4,1,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:clay)
+UnderWaterOre(minecraft:gravel,6,1,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
+Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)
+StrongholdsEnabled: true
+WoodlandMansionsEnabled: false
+OceanMonumentsEnabled: false
+NetherFortressesEnabled: false
+VillageType: disabled
+MineshaftType: normal
+RareBuildingType: disabled
+BuriedTreasureEnabled: false
+ShipWreckEnabled: false
+ShipWreckBeachedEnabled: false
+PillagerOutpostEnabled: false
+BastionRemnantEnabled: false
+NetherFossilEnabled: false
+EndCityEnabled: false
+RuinedPortalType: disabled
+OceanRuinsType: disabled
+SpawnMonsters: [{"mob": "minecraft:spider", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:zombie", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:skeleton", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:creeper", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:slime", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:enderman", "weight": 10, "min": 1, "max": 4}, {"mob": "minecraft:witch", "weight": 5, "min": 1, "max": 1}]
+SpawnCreatures: [{"mob": "minecraft:sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "minecraft:rabbit", "weight": 10, "min": 3, "max": 3}, {"mob": "minecraft:pig", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:chicken", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:cow", "weight": 8, "min": 4, "max": 4}]
+SpawnWaterCreatures: [{"mob": "minecraft:squid", "weight": 10, "min": 4, "max": 4}]
+SpawnAmbientCreatures: [{"mob": "minecraft:bat", "weight": 10, "min": 8, "max": 8}]
+SpawnWaterAmbientCreatures: []

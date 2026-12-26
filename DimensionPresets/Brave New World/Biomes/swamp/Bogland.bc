@@ -79,7 +79,6 @@ UnderWaterOre(minecraft:gravel,6,1,100.0,minecraft:dirt,minecraft:coarse_dirt,mi
 Dungeon(1,8.0,100,100)
 Tree(10,Birch,20,Taiga1,10,Taiga2,10,Tree,80)
 Grass(Tallgrass,NotGrouped,10,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
-Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)
 StrongholdsEnabled: true
 WoodlandMansionsEnabled: false
 OceanMonumentsEnabled: false

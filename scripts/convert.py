@@ -242,7 +242,7 @@ def main():
             put(k, P.colour(v) if v.startswith('#') else v)
         for line in invalid:
             note('dropped-lines', f'{name}: {line} -- flagged INVALID by OTG 1.16')
-        o += res.convert(name, funcs) + [P.FREEZE]
+        o += res.convert(name, funcs) + P.snow(world)
         for k in STRUCTURES:
             put(k, s[k.lower()])
         lists = mob_lists(biomes, name)
@@ -281,7 +281,7 @@ def write_world(out, s, funcs, names):
     put('Author', s['author'])
     put('Description', s['description'])
     put('MajorVersion', 0)
-    put('MinorVersion', 1)
+    put('MinorVersion', 2)
     put('SelectableInWorldCreation', 'false')
     put('WorldFog', P.colour(s['worldfog']))
     for k in WORLD_COPIED:
@@ -292,6 +292,8 @@ def write_world(out, s, funcs, names):
             o.append(f'BiomeGroup({a[0]}, {a[1]}, {a[2]}, {names("WorldConfig.ini", ",".join(a[3:]))})')
     for k in ('IsleBiomes', 'BorderBiomes'):
         put(k, names('WorldConfig.ini', s[k.lower()]))
+    # OTG 1.16 had no such setting and always counted the corners.
+    put('ImprovedBiomeBorders', 'true')
     P.terrain_formula(s, put)
     for k in WORLD_COPIED_2:
         put(k, s[k.lower()])

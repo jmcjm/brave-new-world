@@ -79,7 +79,6 @@ Ore(minecraft:deepslate_emerald_ore,7,2,66.326531,-56,8,minecraft:deepslate,mine
 UnderWaterOre(minecraft:sand,7,3,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
 UnderWaterOre(minecraft:clay,4,1,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:clay)
 UnderWaterOre(minecraft:gravel,6,1,100.0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
-Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)
 StrongholdsEnabled: true
 WoodlandMansionsEnabled: false
 OceanMonumentsEnabled: false

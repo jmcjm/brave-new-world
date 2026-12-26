@@ -452,8 +452,9 @@ def snow_temperature(biome, value):
     return f'{new:.4f}'
 
 
-# The mod's own snow pass places nothing on 26.4.1, so snow and ice come from the vanilla feature, as in DefaultPreset.
-FREEZE = 'Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)'
+def snow(world):
+    """The vanilla feature lays one layer. With BetterSnowFall OTG lays up to 8 itself, but only in biomes without it."""
+    return [] if world['bettersnowfall'] == 'true' else ['Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)']
 
 
 # --------------------------------------------------------------------------- caves

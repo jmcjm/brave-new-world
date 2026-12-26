@@ -90,7 +90,6 @@ Plant(Peony,2,100.0,0,128,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,
 Plant(RedMushroom,1,12.0,0,128,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
 Plant(BrownMushroom,1,25.0,0,128,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
 Reed(minecraft:sugar_cane,3,100.0,0,128,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:sand,minecraft:grass_block)
-Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)
 StrongholdsEnabled: true
 WoodlandMansionsEnabled: false
 OceanMonumentsEnabled: false

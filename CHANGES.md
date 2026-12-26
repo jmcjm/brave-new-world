@@ -1,6 +1,6 @@
 # Brave New World for OpenTerrainGenerator 26.4
 
-The preset of aswheaton, converted for OpenTerrainGenerator 0.6 on Minecraft 26.4.1. It was written for OTG 1.12.2 and
+The preset of aswheaton, converted for OpenTerrainGenerator 0.8 on Minecraft 26.4.1. It was written for OTG 1.12.2 and
 updated by its author to OTG 1.16.5 in September 2021 (commit `89faf20`). This port starts from the author's last
 release, the tag `v0.1.1-beta` of October 2021, which is one commit newer than the `master` branch and turns ore
 generation on.
@@ -10,6 +10,9 @@ It is a port, not a new version: no new biomes, underground biomes, structures, 
 World type: **Brave New World**. Preset folder: `Brave New World`. Id of its biomes: `brave_new_world`.
 
 Install: copy `DimensionPresets` and `WorldPresets` into `config/OpenTerrainGenerator`.
+
+**Needs OTG 0.8.** The preset leaves the snow to `BetterSnowFall: true`, which lays a single layer in OTG 0.7 and nothing on
+grass or stone in OTG 0.6.
 
 ## What changes the look
 
@@ -25,8 +28,9 @@ Install: copy `DimensionPresets` and `WorldPresets` into `config/OpenTerrainGene
 - **Isles and borders.** 1.16 placed an isle or border biome only if the lists `IsleBiomes` and `BorderBiomes` of the
   world named it. 26.4 does not look at these lists, so `IsleInBiomes` and `BorderInBiomes` are empty for the 16 biomes
   where 1.16 placed nothing.
-- **Snow** comes from `Registry(minecraft:freeze_top_layer,...)`, because the snow of OTG 0.6 itself places nothing on
-  26.4.1. Air now cools more slowly with height, so `BiomeTemperature` of the mountain biomes is lower and their snow
+- **Borders** also grow at the corners of a biome (`ImprovedBiomeBorders: true`). OTG 1.16 had no such setting and always did that.
+- **Snow** is that of the original, `BetterSnowFall: true`: the colder, the deeper, up to 8 layers. Air now cools more slowly with height, so
+  the snow gets deeper more slowly on the way up, and `BiomeTemperature` of the mountain biomes is lower and their snow
   line stays where it was (for example Y 124 in `Mountains`). Their grass colour is written out and did not change.
 - **Trees.** Leaves that are more than 6 blocks from a log, or that 1.12 marked as not decaying, are persistent.
   Otherwise the big trees would lose them within minutes.

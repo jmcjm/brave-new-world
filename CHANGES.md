@@ -1,0 +1,56 @@
+# Brave New World for OpenTerrainGenerator 26.4
+
+The preset of aswheaton, converted for OpenTerrainGenerator 0.6 on Minecraft 26.4.1. It was written for OTG 1.12.2 and
+updated by its author to OTG 1.16.5 in September 2021 (commit `89faf20`). This port starts from the author's last
+release, the tag `v0.1.1-beta` of October 2021, which is one commit newer than the `master` branch and turns ore
+generation on.
+
+It is a port, not a new version: no new biomes, underground biomes, structures, plants, mobs or ore kinds.
+
+World type: **Brave New World**. Preset folder: `Brave New World`. Id of its biomes: `brave_new_world`.
+
+Install: copy `DimensionPresets` and `WorldPresets` into `config/OpenTerrainGenerator`.
+
+## What changes the look
+
+- **Depth.** The world reaches from Y -64 to 319. Below Y 0 it is deepslate. Every `Ore`, `Liquid`, `SmallLake`,
+  `UnderGroundLake` and `Dungeon` line that reached the old bottom continues to the new one with the same number of
+  attempts per layer.
+- **Ores** are those of the original: coal, iron, gold, redstone, lapis, diamond and, in the mountains, emerald, plus the
+  ore in its rocks (`we-CoalRock`, `we-IronRock` and so on). Below Y 0 they are deepslate ores. Copper and the large
+  ore veins of new Minecraft stay out.
+- **Caves** are OTG's own caves as before, not the noise caves of new Minecraft. They continue to Y -56 with the same
+  number of cave starts per layer (`CaveRarity` 7 -> 13), thickest at the bottom. The lava level moved from Y 10 to
+  Y -54.
+- **Isles and borders.** 1.16 placed an isle or border biome only if the lists `IsleBiomes` and `BorderBiomes` of the
+  world named it. 26.4 does not look at these lists, so `IsleInBiomes` and `BorderInBiomes` are empty for the 16 biomes
+  where 1.16 placed nothing.
+- **Snow** comes from `Registry(minecraft:freeze_top_layer,...)`, because the snow of OTG 0.6 itself places nothing on
+  26.4.1. Air now cools more slowly with height, so `BiomeTemperature` of the mountain biomes is lower and their snow
+  line stays where it was (for example Y 124 in `Mountains`). Their grass colour is written out and did not change.
+- **Trees.** Leaves that are more than 6 blocks from a log, or that 1.12 marked as not decaying, are persistent.
+  Otherwise the big trees would lose them within minutes.
+- **Mobs** are the spawn lists of 1.16.5, written out.
+
+## Translated
+
+- `otg:stone`, `otg:dirt` and `otg:stained_clay` were block tags of OTG 1.16. 26.4 does not have them, so the blocks are
+  written out.
+- `minecraft:grass` (the plant) is now `minecraft:short_grass`.
+- `Cornflower` in `Mountain Meadow` is `minecraft:cornflower`. OTG 1.16 read a plant name that it did not know as the
+  id of a block.
+- Volatility, fracture and average height have the scale of `ConfigVersion: 3`; the terrain formula is that of 1.16.
+- Objects have 26.4.1 blocks. The numbers of the BO2 trees were read with their meaning in 1.12.
+
+## Left out
+
+- `CustomObject(UseWorld)` in 61 biomes and `Fossil(1.156)` in 5: OTG 1.16 placed nothing for them either.
+- 61 blocks `233.8` in the tree `hugebirch2`. That number belonged to a mod of an older Minecraft; read as 1.12 it
+  would hang red shulker boxes in the tree.
+
+## Converting again
+
+    git worktree add ../bnw-1.16 v0.1.1-beta
+    python3 scripts/convert.py ../bnw-1.16 <output folder> <folder for the full lists of changes>
+
+The third argument writes every single change, one line each.

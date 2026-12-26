@@ -176,6 +176,21 @@ STRUCTURES = ('StrongholdsEnabled', 'WoodlandMansionsEnabled', 'OceanMonumentsEn
               'OceanRuinsType')
 
 
+def repair_water(biomes, files, borders):
+    """Water ends in a standing wall where a neighbour with a lower level has no ground."""
+    biomes['ForestHills'][0].update(useworldwaterlevel='true', waterlevelmax='63')
+    lake, _, _ = biomes['Mountain Lake']
+    lake.update(biomeheight='-0.6', biomevolatility='0.15', waterlevelmax='108')
+    mountains, functions, invalid = biomes['Mountains']
+    rim = {**mountains, **{k: lake[k] for k in lake if k.startswith('volatility') or k in ('smoothradius', 'waterlevelmax')}}
+    # The rim has the level of the lake: where the shore is low, the lake goes on into it and ends at its slope.
+    rim.update(biomeheight='0.9', biomevolatility='0.15', biomeisborder='Mountain Lake', biomesizewhenborder='9', isleinbiome='',
+               biomerarity='100', biomecolor='#4B7061')
+    biomes['Mountain Lake Rim'] = rim, functions, invalid
+    files['Mountain Lake Rim'] = os.path.join(os.path.dirname(files['Mountain Lake']), 'Mountain Lake Rim.bc')
+    borders.add('Mountain Lake Rim')
+
+
 def main():
     files = {}
     for root, _, fs in os.walk(os.path.join(SRC, 'WorldBiomes')):
@@ -188,6 +203,7 @@ def main():
     res = P.Resources(Reader, P.object_names(objects), ores_disabled=world['disableoregen'] == 'true')
 
     isles, borders = ({x.strip() for x in world[k].split(',')} for k in ('islebiomes', 'borderbiomes'))
+    repair_water(biomes, files, borders)
 
     def names(owner, value):
         have = []
@@ -281,7 +297,7 @@ def write_world(out, s, funcs, names):
     put('Author', s['author'])
     put('Description', s['description'])
     put('MajorVersion', 0)
-    put('MinorVersion', 2)
+    put('MinorVersion', 3)
     put('SelectableInWorldCreation', 'false')
     put('WorldFog', P.colour(s['worldfog']))
     for k in WORLD_COPIED:

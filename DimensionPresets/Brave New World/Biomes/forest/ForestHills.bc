@@ -30,8 +30,8 @@ GroundBlock: minecraft:dirt
 UnderWaterSurfaceBlock: minecraft:dirt
 SurfaceAndGroundControl: 
 ReplacedBlocks: None
-UseWorldWaterLevel: false
-WaterLevelMax: 79
+UseWorldWaterLevel: true
+WaterLevelMax: 63
 WaterLevelMin: -64
 WaterBlock: minecraft:water
 IceBlock: minecraft:ice

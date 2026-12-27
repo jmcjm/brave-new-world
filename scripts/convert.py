@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Brave New World by aswheaton, written for OTG 1.16.5 (Spigot) -> OpenTerrainGenerator 26.4 (ConfigVersion 3).
+"""Brave New World by aswheaton, written for OTG 1.16.5 (Spigot) -> BetterTerrainEngine 26.4 (ConfigVersion 3).
 
 Usage: convert.py <folder with the original preset> <output folder> [<folder for the full change lists>]
 
@@ -297,7 +297,7 @@ def write_world(out, s, funcs, names):
     put('Author', s['author'])
     put('Description', s['description'])
     put('MajorVersion', 0)
-    put('MinorVersion', 3)
+    put('MinorVersion', 4)
     put('SelectableInWorldCreation', 'false')
     put('WorldFog', P.colour(s['worldfog']))
     for k in WORLD_COPIED:

@@ -1,6 +1,6 @@
-# Brave New World for OpenTerrainGenerator 26.4
+# Brave New World for BetterTerrainEngine 26.4
 
-The preset of aswheaton, converted for OpenTerrainGenerator 0.8 on Minecraft 26.4.1. It was written for OTG 1.12.2 and
+The preset of aswheaton, converted for BetterTerrainEngine (BTE) on Minecraft 26.4.1. It was written for OTG 1.12.2 and
 updated by its author to OTG 1.16.5 in September 2021 (commit `89faf20`). This port starts from the author's last
 release, the tag `v0.1.1-beta` of October 2021, which is one commit newer than the `master` branch and turns ore
 generation on.
@@ -10,10 +10,9 @@ rim of the mountain lakes (see "Water levels").
 
 World type: **Brave New World**. Preset folder: `Brave New World`. Id of its biomes: `brave_new_world`.
 
-Install: copy `DimensionPresets` and `WorldPresets` into `config/OpenTerrainGenerator`.
+Install: copy `DimensionPresets` and `WorldPresets` into `config/BetterTerrainEngine`.
 
-**Needs OTG 0.8.** The preset leaves the snow to `BetterSnowFall: true`, which lays a single layer in OTG 0.7 and nothing on
-grass or stone in OTG 0.6.
+**Needs BTE alpha-1.0 or newer**, the successor of OpenTerrainGenerator (OTG). The version for OTG is 0.3, commit `14b2ebf`.
 
 ## What changes the look
 
@@ -23,7 +22,7 @@ grass or stone in OTG 0.6.
 - **Ores** are those of the original: coal, iron, gold, redstone, lapis, diamond and, in the mountains, emerald, plus the
   ore in its rocks (`we-CoalRock`, `we-IronRock` and so on). Below Y 0 they are deepslate ores. Copper and the large
   ore veins of new Minecraft stay out.
-- **Caves** are OTG's own caves as before, not the noise caves of new Minecraft. They continue to Y -56 with the same
+- **Caves** are BTE's own caves, as OTG had them, not the noise caves of new Minecraft. They continue to Y -56 with the same
   number of cave starts per layer (`CaveRarity` 7 -> 13), thickest at the bottom. The lava level moved from Y 10 to
   Y -54.
 - **Isles and borders.** 1.16 placed an isle or border biome only if the lists `IsleBiomes` and `BorderBiomes` of the

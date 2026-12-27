@@ -1,5 +1,5 @@
 # Brave New World - A Minecraft Terrain Generator
-Config files for a custom terrain generator using the Open Terrain Generator plugin for Spigot.
+Config files for a custom terrain generator using BetterTerrainEngine (BTE), the successor of OpenTerrainGenerator (OTG). Needs BTE alpha-1.0 or newer.
 
 This terrain preset overhauls the existing vanilla biomes and adds new ones. It emphasizes more realistic mountain landscapes which make use of the full world height and more interesting plains, forests, and deserts. It also redistributes ores and other resources to create local scarcity and facililate player economies.
 
